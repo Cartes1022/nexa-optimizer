@@ -7,7 +7,6 @@ NEXA analiza tu hardware, detecta el cuello de botella y el plan que mejor encaj
 
 
 ## Lo que hace
-<img width="1442" height="921" alt="Home" src="https://github.com/user-attachments/assets/b50432df-7f34-4645-b054-0d32126eaabe" />
 - **Diagnóstico automático**: GPU principal (ignora gráficas integradas y virtuales como Parsec), CPU, RAM (capacidad, módulos y velocidad), disco del sistema (SSD/HDD/NVMe, espacio libre), Windows y si el equipo es portátil.
 - **Puntuación y cuello de botella**: notas orientativas de 0 a 100 por componente, detección del límite principal y avisos honestos (por ejemplo, un solo módulo de RAM o Windows instalado en HDD).
 - **Tres planes**:
@@ -20,6 +19,9 @@ NEXA analiza tu hardware, detecta el cuello de botella y el plan que mejor encaj
 - **Estimación orientativa de FPS** a 1080p para 8 juegos, con ganancias realistas y limitadas (nunca más de ~14 %). No es un benchmark.
 - **Copias de seguridad**: una copia JSON antes de cada aplicación de cambios, copias manuales cuando quieras y una red de seguridad automática antes de restaurar.
 - **Reversión real**: al revertir se restauran los valores exactos que tenía tu PC (valores de registro, tipo de inicio de servicios, plan de energía activo, ajustes TCP). Si un ajuste ya estaba activo antes de NEXA y no hay copia previa, se revierte con valores seguros predeterminados de Windows. Si NEXA aplicó un ajuste que antes estaba a medias (estado parcial), deshacerlo devuelve exactamente ese estado parcial, no los valores por defecto.
+
+<img width="1442" height="921" alt="Home" src="https://github.com/user-attachments/assets/b50432df-7f34-4645-b054-0d32126eaabe" />
+
 
 ## Seguridad y reversibilidad
 
