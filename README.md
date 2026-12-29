@@ -1,11 +1,13 @@
 # NEXA Optimizer
+<img width="1344" height="756" alt="logo" src="https://github.com/user-attachments/assets/467d78a1-8970-46a7-bf54-0248fa9d0c59" />
 
 Optimizador de rendimiento para gaming en Windows con diagnóstico del equipo, plan recomendado, copias de seguridad automáticas y reversión real de cada cambio.
 
 NEXA analiza tu hardware, detecta el cuello de botella y el plan que mejor encaja con tu PC (gama baja, media, alta o entusiasta; escritorio o portátil) y te deja revisar ajuste por ajuste qué se va a aplicar antes de tocar nada. Ningún ajuste sensible (Game Bar, Game Pass/Xbox, impresora, Bluetooth, búsqueda de Windows, apps en segundo plano, efectos visuales…) se desactiva sin tu confirmación explícita.
 
-## Lo que hace
 
+## Lo que hace
+<img width="1442" height="921" alt="Home" src="https://github.com/user-attachments/assets/b50432df-7f34-4645-b054-0d32126eaabe" />
 - **Diagnóstico automático**: GPU principal (ignora gráficas integradas y virtuales como Parsec), CPU, RAM (capacidad, módulos y velocidad), disco del sistema (SSD/HDD/NVMe, espacio libre), Windows y si el equipo es portátil.
 - **Puntuación y cuello de botella**: notas orientativas de 0 a 100 por componente, detección del límite principal y avisos honestos (por ejemplo, un solo módulo de RAM o Windows instalado en HDD).
 - **Tres planes**:
@@ -53,8 +55,8 @@ Puedes abrir la carpeta desde **Ajustes → Tus datos → Abrir carpeta de copia
 
 Los artefactos están en `release\`:
 
-- `NEXA-Optimizer-2.0.0-x64.exe` — instalador NSIS (permite elegir carpeta, crea accesos directos y desinstalador; admite actualización automática).
-- `NEXA-Optimizer-2.0.0-portable.exe` — versión portable; se extrae a una carpeta temporal y se ejecuta sin instalar.
+- `NEXA-Optimizer-2.x.x-x64.exe` — instalador NSIS (permite elegir carpeta, crea accesos directos y desinstalador; admite actualización automática).
+- `NEXA-Optimizer-2.x.x-portable.exe` — versión portable; se extrae a una carpeta temporal y se ejecuta sin instalar.
 
 Ambos están sin firmar (no hay certificado de código configurado), así que Windows SmartScreen puede mostrar un aviso la primera vez («Más información → Ejecutar de todas formas»).
 
